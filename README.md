@@ -1,2 +1,2 @@
 # RestAPIsGo
-This project contains RESTAPIS developed using goLang. Code coaints login, signUp, JWT for authentication, middleware use for routes authentication
+This project contains REST APIs developed using GoLang. Code contains login, sign up, JWT for authentication, and middleware used for route authentication
